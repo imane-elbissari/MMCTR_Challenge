@@ -1,0 +1,1 @@
+ 20261120-232149,[command] python run_expid.py --config config/din_config --expid DIN_low_ram --gpu 0,[exp_id] DIN_low_ram,[dataset_id] MicroLens_1M_x2,[train] N.A.,[val] AUC: 0.765873 - logloss: 0.426407

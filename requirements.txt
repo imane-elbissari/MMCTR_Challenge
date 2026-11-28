@@ -1,0 +1,12 @@
+pyyaml>=6.0.1
+scikit-learn
+numpy
+scipy
+pandas
+h5py
+tqdm
+pyarrow
+polars
+ray[data]>=2.52.0
+pydantic
+fuxictr==2.3.10

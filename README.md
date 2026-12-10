@@ -99,6 +99,4 @@ source activate fuxictr
 
 + Jieming Zhu, Jinyang Liu, Shuai Yang, Qi Zhang, Xiuqiang He. [Open Benchmarking for Click-Through Rate Prediction](https://arxiv.org/abs/2009.05794). *The 30th ACM International Conference on Information and Knowledge Management (CIKM)*, 2021.
 
-  
 
-<img width="3200" height="1600" alt="Architecture" src="https://github.com/user-attachments/assets/3f86bc42-d7a1-457d-af84-78d26f395ab0" />

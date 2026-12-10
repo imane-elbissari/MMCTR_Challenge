@@ -1,3 +1,4 @@
+<img width="3200" height="1600" alt="Architecture" src="https://github.com/user-attachments/assets/3efe3619-493e-4523-a3f2-3f89f64e5775" />
 ## WWW2025_MMCTR_Challenge
 
 The MMCTR challenge is organized by the WebConf 2025 EReL@MIR workshop, which contains two sub-tasks: multimodal item embedding and multimodal CTR prediction. The first task centers on developing multimodal representation learning and fusion methods tailored for recommendation tasks, while the second focuses on designing CTR prediction models that effectively utilize embedding features to enhance recommendation accuracy. The two challenge tasks are designed to promote potential solutions with practical value and insights for industrial applications. 
@@ -99,3 +100,5 @@ source activate fuxictr
 + Jieming Zhu, Jinyang Liu, Shuai Yang, Qi Zhang, Xiuqiang He. [Open Benchmarking for Click-Through Rate Prediction](https://arxiv.org/abs/2009.05794). *The 30th ACM International Conference on Information and Knowledge Management (CIKM)*, 2021.
 
   
+
+<img width="3200" height="1600" alt="Architecture" src="https://github.com/user-attachments/assets/3f86bc42-d7a1-457d-af84-78d26f395ab0" />
